@@ -1,62 +1,62 @@
-Calibration: c = 0.744, n_w1 median 3727, n_eff median 2065
+Calibration: c = 0.742, n_w1 median 3755, n_eff median 2065
 
 121 proteins, 67 families. Shape W1, % of <Rg>
                    pair  median  ci_lo  ci_hi   p90   max  median_floor  above_floor_p95
-         network - HPS1   0.509  0.485  0.545 1.111 6.374         0.310            0.554
-     network - STARLING   0.921  0.698  1.055 1.605 3.701         0.425            0.678
-        STARLING - HPS1   1.053  0.742  1.271 1.804 4.947         0.528            0.587
-    shared shape - HPS1   0.559  0.477  1.020 1.915 6.106         0.310            0.545
-shared shape - STARLING   0.799  0.692  1.078 1.809 4.635         0.425            0.645
+         network - HPS1   0.508  0.486  0.542 1.119 6.385         0.311            0.579
+     network - STARLING   0.926  0.700  1.046 1.587 3.704         0.426            0.702
+        STARLING - HPS1   1.053  0.742  1.263 1.804 4.947         0.528            0.603
+    shared shape - HPS1   0.559  0.477  1.015 1.915 6.106         0.311            0.537
+shared shape - STARLING   0.799  0.692  1.078 1.809 4.635         0.426            0.653
 
-STARLING-HPS1 minus network-HPS1: median +0.373 [+0.172, +0.639], network closer on 101/121; Wilcoxon p = 7e-15 (treats proteins as independent)
-Equal noise, network as 2000 samples: median W1 0.660, p90 1.159; STARLING minus network median +0.250 [-0.003, +0.514], network closer on 82/121
-Spearman network-HPS1 vs network-STARLING: 0.09
+STARLING-HPS1 minus network-HPS1: median +0.381 [+0.180, +0.635], network closer on 99/121; Wilcoxon p = 6.2e-15 (treats proteins as independent)
+Equal noise, network as 2000 samples: median W1 0.674, p90 1.148; STARLING minus network median +0.254 [+0.004, +0.501], network closer on 84/121
+Spearman network-HPS1 vs network-STARLING: 0.11
 Spearman network-HPS1 vs STARLING-HPS1: 0.32
-beats shared shape against HPS1, network: 61/121
+beats shared shape against HPS1, network: 63/121
 beats shared shape against HPS1, STARLING: 43/121
 
 Width and asymmetry against HPS1:
-  network: CV ratio median 1.012, median |ratio-1| 0.023, r 0.77; skew diff median +0.064, MAE 0.087, r 0.69
+  network: CV ratio median 1.011, median |ratio-1| 0.023, r 0.77; skew diff median +0.065, MAE 0.085, r 0.69
   STARLING: CV ratio median 0.988, median |ratio-1| 0.036, r 0.68; skew diff median -0.015, MAE 0.145, r 0.37
 
-Split-half W1 / twice the floor, median, after calibration: HPS1 1.00, STARLING 1.00 (should be about 1)
-Proteins whose HPS1 shape is measurably away from the shared shape: 66/121
-  closer to HPS1 than the shared shape, network: 53/66, median 0.630 vs 1.236
-  closer to HPS1 than the shared shape, network as 2000 samples: 51/66, median 0.759 vs 1.236
-  closer to HPS1 than the shared shape, STARLING: 42/66, median 1.108 vs 1.236
-Median over families: {'w1_net_hps1': 0.51, 'w1_net_starling': 0.852, 'w1_starling_hps1': 0.823, 'w1_baseline_hps1': 0.65}
-Proteins with N >= 20: {'w1_net_hps1': 0.508, 'w1_net_starling': 0.915, 'w1_starling_hps1': 1.053, 'w1_baseline_hps1': 0.549}
+Split-half W1 / twice the floor, median, after calibration: HPS1 1.02, STARLING 0.99 (should be about 1)
+Proteins whose HPS1 shape is measurably away from the shared shape: 65/121
+  closer to HPS1 than the shared shape, network: 53/65, median 0.645 vs 1.246
+  closer to HPS1 than the shared shape, network as 2000 samples: 50/65, median 0.739 vs 1.246
+  closer to HPS1 than the shared shape, STARLING: 42/65, median 1.114 vs 1.246
+Median over families: {'w1_net_hps1': 0.51, 'w1_net_starling': 0.855, 'w1_starling_hps1': 0.823, 'w1_baseline_hps1': 0.65}
+Proteins with N >= 20: {'w1_net_hps1': 0.508, 'w1_net_starling': 0.913, 'w1_starling_hps1': 1.053, 'w1_baseline_hps1': 0.549}
 Largest family sizes: {'A1_LCD': 26, 'Tau': 15, 'PNt': 8, 'p27': 6}
   Spearman CV net vs HPS1, N >= 30: 0.74
   Spearman CV starling vs HPS1, N >= 30: 0.38
-  Spearman skew net vs HPS1, N >= 30: 0.63
+  Spearman skew net vs HPS1, N >= 30: 0.64
   Spearman skew starling vs HPS1, N >= 30: 0.21
 
 Largest network-HPS1:
                               name   N  w1_net_hps1  w1_net_starling  w1_starling_hps1  w1_baseline_hps1  floor_net_hps1
-                           p27_v78 107         6.37             3.70              2.81              6.11            0.28
+                           p27_v78 107         6.39             3.70              2.81              6.11            0.27
                            p27_v56 107         4.92             0.49              4.95              4.70            0.31
-              HeV_PNT3_CTD_200_254  77         1.93             2.19              0.54              1.74            0.43
-                         stath_NTD  15         1.90             2.81              1.02              4.56            0.58
-                           Tau_K23 258         1.54             0.64              1.86              2.41            0.32
-chloroplastic_calvin_cycle_protein 100         1.44             0.92              1.56              1.54            0.37
+              HeV_PNT3_CTD_200_254  77         1.91             2.17              0.54              1.74            0.42
+                         stath_NTD  15         1.78             2.68              1.02              4.56            0.53
+                           Tau_K23 258         1.54             0.65              1.86              2.41            0.33
+chloroplastic_calvin_cycle_protein 100         1.44             0.93              1.56              1.54            0.40
 
 Largest STARLING-HPS1:
             name   N  w1_net_hps1  w1_net_starling  w1_starling_hps1  w1_baseline_hps1  floor_net_hps1
          p27_v56 107         4.92             0.49              4.95              4.70            0.31
-         p27_v78 107         6.37             3.70              2.81              6.11            0.28
-         Tau_K25 185         1.35             1.18              2.26              2.16            0.35
-A1_LCD_aro_plus_ 137         0.46             2.24              2.26              0.35            0.29
-       alpha_syn 140         1.09             1.17              2.24              1.57            0.18
-         Tau_K10 167         0.60             1.71              2.11              1.18            0.32
+         p27_v78 107         6.39             3.70              2.81              6.11            0.27
+         Tau_K25 185         1.35             1.18              2.26              2.16            0.34
+A1_LCD_aro_plus_ 137         0.47             2.22              2.26              0.35            0.28
+       alpha_syn 140         1.09             1.17              2.24              1.57            0.17
+         Tau_K10 167         0.60             1.69              2.11              1.18            0.31
 
 Largest network-STARLING:
                 name   N  w1_net_hps1  w1_net_starling  w1_starling_hps1  w1_baseline_hps1  floor_net_hps1
-             p27_v78 107         6.37             3.70              2.81              6.11            0.28
-           stath_NTD  15         1.90             2.81              1.02              4.56            0.58
-    A1_LCD_aro_plus_ 137         0.46             2.24              2.26              0.35            0.29
-HeV_PNT3_CTD_200_254  77         1.93             2.19              0.54              1.74            0.43
-          RS-peptide  18         1.19             1.82              1.14              5.65            0.44
- A1_LCD_12F_plus_12Y 137         0.61             1.82              1.80              0.55            0.30
+             p27_v78 107         6.39             3.70              2.81              6.11            0.27
+           stath_NTD  15         1.78             2.68              1.02              4.56            0.53
+    A1_LCD_aro_plus_ 137         0.47             2.22              2.26              0.35            0.28
+HeV_PNT3_CTD_200_254  77         1.91             2.17              0.54              1.74            0.42
+            Histatin  24         0.37             1.91              2.11              5.01            0.40
+          RS-peptide  18         1.21             1.87              1.14              5.65            0.41
 
 N below the network's domain: RS-peptide (18), stath_NTD (15)
